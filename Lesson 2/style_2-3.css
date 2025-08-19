@@ -1,0 +1,42 @@
+body {
+    background-color: rgb(78, 110, 80);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.months {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 15px 0px;
+}
+
+.month-card {
+    background-color: #d0e1c7;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    color: #000000;
+}
+
+.month-card h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.month-card p {
+    margin: 5px 0;
+    font-size: 15px;
+}
+.month-card:hover{
+    transition: 2s;
+    transform: scale(1.10);
+}
