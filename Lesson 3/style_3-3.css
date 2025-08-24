@@ -1,0 +1,45 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth; /* Для плавной прокрутки */
+}
+
+section, header, main {
+    height: 100vh; /* Каждая секция занимает всю высоту экрана */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+#section1 {
+    background-color: lightblue;
+}
+
+#section2 {
+    background-color: lightgreen;
+}
+
+#section3 {
+    background-color: #ed686e;
+}
+
+/* Дополнительные стили для контента */
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+p {
+    max-width: 90%;
+    line-height: 1.6;
+}
+
+a {
+    font-size: 3em;
+    text-decoration: none;
+    color: black;
+    margin-top: 50px;
+}
